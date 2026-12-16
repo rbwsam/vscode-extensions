@@ -10,6 +10,7 @@
   },
   "engines": { "vscode": "^1.90.0" },
   "main": "./extension.js",
+  "files": ["extension.js", "worktrees.js"],
   "scripts": {
     "deploy": "npx --yes @vscode/vsce@4 package --skip-license -o /tmp/worktree-switch.vsix && code --install-extension /tmp/worktree-switch.vsix --force"
   },
