@@ -1,0 +1,20 @@
+{
+  "name": "worktree-switch",
+  "displayName": "Worktree Switch",
+  "publisher": "local",
+  "version": "0.0.4",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rbwsam/vscode-extensions",
+    "directory": "worktree-switch"
+  },
+  "engines": { "vscode": "^1.90.0" },
+  "main": "./extension.js",
+  "scripts": {
+    "deploy": "npx --yes @vscode/vsce@4 package --skip-license -o /tmp/worktree-switch.vsix && code --install-extension /tmp/worktree-switch.vsix --force"
+  },
+  "contributes": {
+    "commands": [{ "command": "worktreeSwitch.switch", "title": "Switch Worktree" }],
+    "keybindings": [{ "command": "worktreeSwitch.switch", "key": "alt+q" }]
+  }
+}
